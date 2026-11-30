@@ -1,0 +1,1 @@
+Facoltativo: inserisci qui i file Manrope e JetBrains Mono in formato WOFF2, distribuiti con licenza SIL Open Font License. La prima versione usa i font di sistema come fallback; per attivare i WOFF2 aggiungi le dichiarazioni @font-face nel CSS.
